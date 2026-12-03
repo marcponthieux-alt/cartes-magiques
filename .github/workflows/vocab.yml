@@ -10,8 +10,16 @@ jobs:
     steps:
       - run: |
           curl -sSL -o model.zip https://alphacephei.com/vosk/models/vosk-model-small-fr-0.22.zip && unzip -q model.zip
+          pip install -q vosk
           mkdir out; find vosk-model-small-fr-0.22 -type f | xargs ls -la > out/files.txt
-          W=$(find vosk-model-small-fr-0.22 -name words.txt | head -1); echo "$W" >> out/files.txt
-          cut -d' ' -f1 "$W" > out/words.txt; wc -l out/words.txt >> out/files.txt
+          cat > t.py <<'PY'
+          import json, vosk
+          W = "a b c d e f g h i j k l m n o p q r s t u v w x y z bé bée cé dé eu euh effe èf gé ache hache ji ka elle aile èl emme aime enne haine pé qu cu ku erre air esse té vé ixe grec igrec zède zed accent aigu grave circonflexe cédille tréma apostrophe tiret trait union espace effacer efface valider fini deux double j'ai ai et oui non ça c'est hop ok rien".split()
+          m = vosk.Model("vosk-model-small-fr-0.22")
+          for w in W:
+              print("TEST", w, flush=True)
+              vosk.KaldiRecognizer(m, 16000, json.dumps([w, "[unk]"]))
+          PY
+          python3 t.py > out/log.txt 2>&1 || true
           cd out && git init -q -b vosk-vocab && git config user.name gha && git config user.email a@b.c && git add -A && git commit -qm vocab
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" vosk-vocab
