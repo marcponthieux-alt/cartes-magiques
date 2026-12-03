@@ -1,0 +1,17 @@
+name: Vocabulaire Vosk (lettres)
+on:
+  push:
+    paths: [".github/workflows/vocab.yml"]
+permissions:
+  contents: write
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sSL -o model.zip https://alphacephei.com/vosk/models/vosk-model-small-fr-0.22.zip && unzip -q model.zip
+          mkdir out; find vosk-model-small-fr-0.22 -type f | xargs ls -la > out/files.txt
+          W=$(find vosk-model-small-fr-0.22 -name words.txt | head -1); echo "$W" >> out/files.txt
+          cut -d' ' -f1 "$W" > out/words.txt; wc -l out/words.txt >> out/files.txt
+          cd out && git init -q -b vosk-vocab && git config user.name gha && git config user.email a@b.c && git add -A && git commit -qm vocab
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" vosk-vocab
