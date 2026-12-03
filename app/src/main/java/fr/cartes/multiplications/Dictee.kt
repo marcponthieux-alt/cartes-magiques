@@ -82,6 +82,12 @@ class Week(val id: Long, val label: String, val words: List<Word>)
 /** Les mots de chaque semaine, saisis par le parent. Gardés dans l'application (fichier dictee.json). */
 class WordStore(ctx: Context) {
     private val file = File(ctx.applicationContext.filesDir, "dictee.json")
+    private val prefs = ctx.applicationContext.getSharedPreferences("dictee", Context.MODE_PRIVATE)
+
+    /** Épeler à voix haute : réglage gardé d'une fois sur l'autre. */
+    var voice: Boolean
+        get() = prefs.getBoolean("voix", false)
+        set(v) { prefs.edit().putBoolean("voix", v).apply() }
     var weeks by mutableStateOf(load())
         private set
 
@@ -173,10 +179,50 @@ object Align {
 enum class DScreen { HOME, ADD, EDIT, PLAY, RESULT }
 enum class DPhase { TYPE1, SHOW1, TYPE2, OK, FAIL }
 
-class DicteeGame(private val progress: Progress, private val speaker: Speaker, val store: WordStore) {
+class DicteeGame(private val progress: Progress, private val speaker: Speaker, val store: WordStore, val ear: Ear) {
     private val h = Handler(Looper.getMainLooper())
 
     var screen by mutableStateOf(DScreen.HOME)
+
+    /* ----- Épeler à voix haute (le clavier reste toujours là) ----- */
+    var voice by mutableStateOf(store.voice)
+        private set
+    var listening by mutableStateOf(false)
+        private set
+    /** Ce que l'enfant vient d'épeler, montré tout de suite pour qu'il puisse corriger. */
+    var heard by mutableStateOf("")
+        private set
+
+    fun toggleVoice() {
+        voice = !voice; store.voice = voice; heard = ""
+        if (voice) listen() else stopEar()
+    }
+
+    private val typing get() = screen == DScreen.PLAY && (phase == DPhase.TYPE1 || phase == DPhase.TYPE2)
+
+    private fun listen() {
+        if (!voice || !ear.usable || !typing) { listening = false; return }
+        listening = true
+        ear.listen(Spell.GRAMMAR) { text -> h.post { onHeard(text) } }
+    }
+
+    private fun stopEar() { ear.stop(); listening = false }
+
+    private fun onHeard(text: String) {
+        if (!typing) return
+        val acts = Spell.parse(text)
+        val shown = mutableListOf<String>()
+        var done = false
+        acts.forEach { a ->
+            when (a) {
+                is Spell.Act.Add -> { key(a.s); shown += if (a.s == " ") "espace" else a.s.uppercase() }
+                Spell.Act.Erase -> { erase(); shown += "⌫" }
+                Spell.Act.Done -> done = true
+            }
+        }
+        if (shown.isNotEmpty()) heard = shown.joinToString("  ")
+        if (done && typed.isNotBlank()) validate() else listen()
+    }
     var list by mutableStateOf<List<Word>>(emptyList())
     var idx by mutableIntStateOf(0)
     var phase by mutableStateOf(DPhase.TYPE1)
@@ -192,7 +238,7 @@ class DicteeGame(private val progress: Progress, private val speaker: Speaker, v
     val current: Word? get() = list.getOrNull(idx)
     fun isNew(w: Word): Boolean = w.w in newIds
 
-    fun back() { h.removeCallbacksAndMessages(null); speaker.stop(); screen = DScreen.HOME }
+    fun back() { h.removeCallbacksAndMessages(null); speaker.stop(); stopEar(); screen = DScreen.HOME }
     fun openAdd() { screen = DScreen.ADD }
     var editing by mutableStateOf<Week?>(null)
     fun openEdit(wk: Week) { editing = wk; screen = DScreen.EDIT }
@@ -234,7 +280,7 @@ class DicteeGame(private val progress: Progress, private val speaker: Speaker, v
     fun replayMissed() { val m = missed.toSet(); start(list.filter { it.w in m }) }
 
     private fun startWord() {
-        typed = ""; first = ""; align = null; phase = DPhase.TYPE1
+        typed = ""; first = ""; align = null; heard = ""; phase = DPhase.TYPE1
         h.postDelayed({ sayWord() }, 300)
     }
 
@@ -242,7 +288,10 @@ class DicteeGame(private val progress: Progress, private val speaker: Speaker, v
     fun sayWord() {
         val w = current ?: return
         speaker.pitch = 1.0f
-        speaker.speak(if (w.sentence.isNotBlank()) "${w.w}... ${w.sentence}... ${w.w}." else "${w.w}... ${w.w}.") {}
+        stopEar() // le micro ne doit pas entendre la voix du téléphone
+        speaker.speak(if (w.sentence.isNotBlank()) "${w.w}... ${w.sentence}... ${w.w}." else "${w.w}... ${w.w}.") {
+            h.post { listen() }
+        }
     }
 
     fun key(c: String) {
@@ -256,6 +305,7 @@ class DicteeGame(private val progress: Progress, private val speaker: Speaker, v
         val w = current ?: return
         typed = typed.trim()
         if (typed.isEmpty()) return
+        stopEar()
         val target = w.w
         when (phase) {
             DPhase.TYPE1 -> {
@@ -281,10 +331,10 @@ class DicteeGame(private val progress: Progress, private val speaker: Speaker, v
     }
 
     /** Les mauvaises lettres sont effacées : il reste le mot avec des trous, l'enfant réécrit tout le mot. */
-    fun retry() { if (phase == DPhase.SHOW1) { typed = ""; phase = DPhase.TYPE2 } }
+    fun retry() { if (phase == DPhase.SHOW1) { typed = ""; heard = ""; phase = DPhase.TYPE2; listen() } }
 
     fun next() {
-        speaker.stop()
+        speaker.stop(); stopEar()
         if (idx + 1 < list.size) { idx++; startWord() } else screen = DScreen.RESULT
     }
 }
@@ -439,7 +489,25 @@ private fun DPlay(d: DicteeGame) {
     val target = w.w
     Column(Modifier.fillMaxSize().padding(12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         DTop("Dictée", "Mot ${d.idx + 1} sur ${d.list.size}" + if (d.isNew(w)) " · nouveau" else " · révision", { d.back() })
-        DBtn("🔊  Écouter le mot", Color.White, D_ACC, Modifier.fillMaxWidth()) { d.sayWord() }
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            DBtn("🔊  Écouter le mot", Color.White, D_ACC, Modifier.weight(1f)) { d.sayWord() }
+            if (d.ear.usable) {
+                DBtn(
+                    if (d.voice) "🎤 Épeler : oui" else "🎤 Épeler : non",
+                    if (d.voice) D_ACC else Color.White, if (d.voice) Color.White else D_SUB, Modifier.weight(0.8f)
+                ) { d.toggleVoice() }
+            }
+        }
+        if (d.voice && (d.phase == DPhase.TYPE1 || d.phase == DPhase.TYPE2)) {
+            Text(
+                when {
+                    d.heard.isNotEmpty() -> "J'ai compris : ${d.heard}   (dis « efface » si je me trompe)"
+                    d.listening -> "🎤 Je t'écoute : dis les lettres une par une, puis « j'ai fini »."
+                    else -> "🎤 Le micro attend la fin du mot…"
+                },
+                fontSize = 13.sp, color = D_SUB, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth()
+            )
+        }
         Column(
             Modifier.fillMaxWidth().weight(1f).clip(RoundedCornerShape(18.dp)).background(Color.White).padding(12.dp),
             horizontalAlignment = Alignment.CenterHorizontally,

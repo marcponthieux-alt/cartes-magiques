@@ -40,7 +40,7 @@ class Game(private val speaker: Speaker, val ear: Ear, val progress: Progress, v
     fun openOri() { cancelAll(); ori.back(); screen = Screen.ORI }
 
     /** Module orthographe (dictée de mots). */
-    val dictee = DicteeGame(progress, speaker, words)
+    val dictee = DicteeGame(progress, speaker, words, ear)
 
     fun openDictee() { cancelAll(); dictee.back(); screen = Screen.DICTEE }
     fun openMath() { goHome() }

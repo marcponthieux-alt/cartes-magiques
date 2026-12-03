@@ -137,11 +137,11 @@ class Ear(ctx: Context) : RecognitionListener {
         )
     }
 
-    fun listen(onText: (String) -> Unit) {
+    fun listen(grammar: String = Answer.GRAMMAR, onText: (String) -> Unit) {
         val m = model ?: return
         stop()
         try {
-            val r = Recognizer(m, 16000f, Answer.GRAMMAR)
+            val r = Recognizer(m, 16000f, grammar)
             val s = SpeechService(r, 16000f)
             rec = r; service = s; cb = onText
             s.startListening(this)

@@ -12,8 +12,8 @@ android {
         applicationId = "fr.cartes.multiplications"
         minSdk = 26
         targetSdk = 34
-        versionCode = 14
-        versionName = "6.5"
+        versionCode = 15
+        versionName = "6.6"
         ndk {
             abiFilters += listOf("arm64-v8a", "armeabi-v7a")
         }
