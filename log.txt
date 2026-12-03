@@ -1,0 +1,411 @@
+LOG (VoskAPI:ReadDataFiles():model.cc:213) Decoding params beam=13 max-active=7000 lattice-beam=4
+LOG (VoskAPI:ReadDataFiles():model.cc:216) Silence phones 1:2:3:4:5:6:7:8:9:10
+LOG (VoskAPI:RemoveOrphanNodes():nnet-nnet.cc:948) Removed 0 orphan nodes.
+LOG (VoskAPI:RemoveOrphanComponents():nnet-nnet.cc:847) Removing 0 orphan components.
+LOG (VoskAPI:ReadDataFiles():model.cc:248) Loading i-vector extractor from vosk-model-small-fr-0.22/ivector/final.ie
+LOG (VoskAPI:ComputeDerivedVars():ivector-extractor.cc:183) Computing derived variables for iVector extractor
+LOG (VoskAPI:ComputeDerivedVars():ivector-extractor.cc:204) Done.
+LOG (VoskAPI:ReadDataFiles():model.cc:282) Loading HCL and G from vosk-model-small-fr-0.22/graph/HCLr.fst vosk-model-small-fr-0.22/graph/Gr.fst
+LOG (VoskAPI:ReadDataFiles():model.cc:308) Loading winfo vosk-model-small-fr-0.22/graph/phones/word_boundary.int
+TEST a
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["a", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST b
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["b", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST c
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["c", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST d
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["d", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST e
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["e", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST f
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["f", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST g
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["g", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST h
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["h", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST i
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["i", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST j
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["j", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST k
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["k", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST l
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["l", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST m
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["m", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST n
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["n", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST o
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["o", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST p
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["p", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST q
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["q", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST r
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["r", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST s
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["s", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST t
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["t", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST u
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["u", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST v
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["v", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST w
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["w", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST x
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["x", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST y
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["y", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST z
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["z", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST bé
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["bé", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST bée
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["bée", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST cé
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["cé", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST dé
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["dé", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST eu
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["eu", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST euh
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["euh", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST effe
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["effe", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST èf
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["èf", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'èf'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.
+TEST gé
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["gé", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ache
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ache", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'ache'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.
+TEST hache
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["hache", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ji
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ji", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ka
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ka", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST elle
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["elle", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST aile
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["aile", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST èl
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["èl", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST emme
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["emme", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'emme'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.
+TEST aime
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["aime", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST enne
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["enne", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'enne'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.
+TEST haine
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["haine", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST pé
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["pé", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST qu
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["qu", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST cu
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["cu", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ku
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ku", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST erre
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["erre", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST air
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["air", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST esse
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["esse", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST té
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["té", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST vé
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["vé", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ixe
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ixe", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST grec
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["grec", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST igrec
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["igrec", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'igrec'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.
+TEST zède
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["zède", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'zède'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.
+TEST zed
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["zed", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST accent
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["accent", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST aigu
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["aigu", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST grave
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["grave", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST circonflexe
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["circonflexe", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST cédille
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["cédille", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'cédille'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.
+TEST tréma
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["tréma", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'tréma'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.
+TEST apostrophe
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["apostrophe", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST tiret
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["tiret", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST trait
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["trait", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST union
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["union", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST espace
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["espace", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST effacer
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["effacer", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST efface
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["efface", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST valider
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["valider", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST fini
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["fini", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST deux
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["deux", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST double
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["double", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST j'ai
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["j'ai", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ai
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ai", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST et
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["et", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST oui
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["oui", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST non
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["non", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ça
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ça", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST c'est
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["c'est", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST hop
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["hop", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ok
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ok", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST rien
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["rien", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST è
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["è", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST é
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["é", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ê
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ê", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST à
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["à", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ç
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ç", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ù
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ù", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST î
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["î", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ï
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ï", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST ë
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ë", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'ë'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.
+TEST ô
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["ô", "[unk]"]
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 3 states and 4 arcs.
+TEST û
+LOG (VoskAPI:UpdateGrammarFst():recognizer.cc:287) ["û", "[unk]"]
+WARNING (VoskAPI:UpdateGrammarFst():recognizer.cc:308) Ignoring word missing in vocabulary: 'û'
+LOG (VoskAPI:Estimate():language_model.cc:142) Estimating language model with ngram-order=2, discount=0.5
+LOG (VoskAPI:OutputToFst():language_model.cc:209) Created language model with 2 states and 2 arcs.

@@ -1,0 +1,14 @@
+-rw-r--r-- 1 runner runner      354 Jan 25  2022 vosk-model-small-fr-0.22/README
+-rw-r--r-- 1 runner runner 15978979 Jan 24  2022 vosk-model-small-fr-0.22/am/final.mdl
+-rw-r--r-- 1 runner runner      153 Jan 20  2022 vosk-model-small-fr-0.22/conf/mfcc.conf
+-rw-r--r-- 1 runner runner      289 Dec 24  2020 vosk-model-small-fr-0.22/conf/model.conf
+-rw-r--r-- 1 runner runner 24029163 Jan 25  2022 vosk-model-small-fr-0.22/graph/Gr.fst
+-rw-r--r-- 1 runner runner 18331442 Jan 25  2022 vosk-model-small-fr-0.22/graph/HCLr.fst
+-rw-r--r-- 1 runner runner      380 Jan 24  2022 vosk-model-small-fr-0.22/graph/disambig_tid.int
+-rw-r--r-- 1 runner runner     1626 Jan 24  2022 vosk-model-small-fr-0.22/graph/phones/word_boundary.int
+-rw-r--r-- 1 runner runner   168048 Jan 23  2022 vosk-model-small-fr-0.22/ivector/final.dubm
+-rw-r--r-- 1 runner runner  9927287 Jan 23  2022 vosk-model-small-fr-0.22/ivector/final.ie
+-rw-r--r-- 1 runner runner    44975 Jan 23  2022 vosk-model-small-fr-0.22/ivector/final.mat
+-rw-r--r-- 1 runner runner     1076 Jan 23  2022 vosk-model-small-fr-0.22/ivector/global_cmvn.stats
+-rw-r--r-- 1 runner runner        0 Dec 31  2021 vosk-model-small-fr-0.22/ivector/online_cmvn.conf
+-rw-r--r-- 1 runner runner       35 Jan  5  2022 vosk-model-small-fr-0.22/ivector/splice.conf
